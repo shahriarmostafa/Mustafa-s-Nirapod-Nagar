@@ -1,0 +1,47 @@
+<section class="page" id="page-activewalk">
+  <div class="risk-banner rb-safe" id="riskBanner">
+    <span class="rb-ico"><i class="bi bi-shield-check"></i></span>
+    <div><b id="rbTitle">Status: Safe</b><span id="rbSub">Sharing live with 8 people · You're being looked after</span></div>
+  </div>
+
+  <div class="journey-live">
+    <div class="row-between">
+      <span class="live-dot"><span class="blink"></span> LIVE · 9:24 PM</span>
+      <span class="tiny" style="opacity:.75"><i class="bi bi-broadcast"></i> Coordinates updating</span>
+    </div>
+    <div class="route">
+      <span class="pin"><i class="bi bi-record-circle"></i></span>
+      <div class="txt"><b>Dhanmondi 27</b><span>Start</span></div>
+    </div>
+    <div class="route-line"></div>
+    <div class="route">
+      <span class="pin"><i class="bi bi-geo-alt-fill"></i></span>
+      <div class="txt"><b>Mirpur 10 · Home</b><span>Current area: Kazipara · ~9 min left</span></div>
+    </div>
+    <div class="mini-bar"><i style="width:62%"></i></div>
+  </div>
+
+  <div class="section-label">How are you feeling right now?</div>
+  <div class="risk-grid">
+    <button class="risk-btn risk-safe" onclick="setRisk('safe')"><i class="bi bi-shield-check"></i> Safe <small>All good</small></button>
+    <button class="risk-btn risk-uncomf" onclick="setRisk('uncomf')"><i class="bi bi-exclamation-circle"></i> Uncomfortable <small>Keep watch</small></button>
+    <button class="risk-btn risk-scared" onclick="setRisk('scared')"><i class="bi bi-emoji-frown"></i> Scared <small>Alert nearby</small></button>
+    <button class="risk-btn risk-danger" id="dangerBtn" onclick="setRisk('danger')"><i class="bi bi-exclamation-octagon-fill"></i> Danger <small>Emergency now</small></button>
+    <button class="risk-btn risk-arrived" onclick="arrived()"><i class="bi bi-check-circle-fill"></i> I've Arrived Safely</button>
+  </div>
+
+  <div class="section-label">Watching over you</div>
+  <div class="card-soft mb-4">
+    <div class="person-row mb-2">
+      <div class="avatar av-2">FN</div>
+      <div class="meta"><b>Farzana Naznin <i class="bi bi-patch-check-fill verify-tick"></i></b><span>Senior Ambassador · 0.6 km</span></div>
+      <span class="avail on"><i></i> Watching</span>
+    </div>
+    <div class="divider"></div>
+    <div class="person-row">
+      <div class="avatar av-1">AM</div>
+      <div class="meta"><b>Ammu (Mother)</b><span>Family · Guardian Circle</span></div>
+      <span class="avail on"><i></i> Watching</span>
+    </div>
+  </div>
+</section>

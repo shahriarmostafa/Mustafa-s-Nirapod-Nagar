@@ -1,0 +1,35 @@
+<section class="page" id="page-alerts">
+  <div class="notice notice-warn"><i class="bi bi-info-circle-fill"></i><div><b>Ambassador view.</b> You help, verify and escalate. You are not police or a judge. Never confront anyone.</div></div>
+
+  <div class="row-between mb-2" style="padding:0 4px">
+    <b class="disp" style="font-size:17px">Nearby Active Alerts</b>
+    <span class="avail on"><i></i> You're Available</span>
+  </div>
+
+  <div class="card-soft" style="border-left:4px solid var(--danger)">
+    <div class="row-between mb-2"><span class="chip chip-danger"><i class="bi bi-exclamation-octagon-fill"></i> DANGER</span><span class="tiny muted">0.5 km · now</span></div>
+    <div class="person-row">
+      <div class="avatar av-5">!</div>
+      <div class="meta"><b>Safe Walk Emergency</b><span>Kazipara main road · live location active</span></div>
+    </div>
+    <button class="btn-block-lg btn-danger mt-3 mb-0" onclick="go('verifytask')"><i class="bi bi-shield-fill-exclamation"></i> Respond Safely</button>
+  </div>
+
+  <div class="card-soft" style="border-left:4px solid var(--scared)">
+    <div class="row-between mb-2"><span class="chip chip-scared"><i class="bi bi-emoji-frown-fill"></i> SCARED</span><span class="tiny muted">1.2 km · 3 min</span></div>
+    <div class="person-row">
+      <div class="avatar av-4">U</div>
+      <div class="meta"><b>Safe Walk · Uttara 7</b><span>Walking alone · requested watch</span></div>
+    </div>
+    <button class="btn-ghost mt-3 mb-0" onclick="go('verifytask')">Acknowledge & Watch</button>
+  </div>
+
+  <div class="section-label">Reports Awaiting Verification</div>
+  <div class="card-soft mb-4">
+    <div class="person-row" onclick="go('verifytask')" style="cursor:pointer">
+      <div class="qa-ico ic-navy" style="margin:0"><i class="bi bi-file-earmark-text"></i></div>
+      <div class="meta"><b>Community Concern #CR-2049</b><span>Harassment · Banani · needs verification</span></div>
+      <i class="bi bi-chevron-right muted"></i>
+    </div>
+  </div>
+</section>

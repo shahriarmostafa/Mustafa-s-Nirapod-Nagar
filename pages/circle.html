@@ -1,0 +1,43 @@
+<section class="page" id="page-circle">
+  <div class="notice notice-guard"><i class="bi bi-people-fill"></i><div>Your Guardian Circle is the group of trusted people who can be alerted and follow your journeys.</div></div>
+
+  <div class="row-between mb-2" style="padding:0 4px">
+    <b class="disp" style="font-size:17px">My Circle</b>
+    <button class="btn-pill chip-navy" onclick="go('addperson')"><i class="bi bi-plus-lg"></i> Add</button>
+  </div>
+
+  <div class="card-soft">
+    <div class="person-row mb-2">
+      <div class="avatar av-1">AM</div>
+      <div class="meta"><b>Ammu (Mother)</b><span>Family · Sees live journey</span></div>
+      <span class="chip chip-navy">Family</span>
+    </div>
+    <div class="divider"></div>
+    <div class="person-row mb-2">
+      <div class="avatar av-2">FN</div>
+      <div class="meta"><b>Farzana Naznin <i class="bi bi-patch-check-fill verify-tick"></i></b><span>Senior Ambassador · Mirpur</span></div>
+      <span class="chip chip-safe">Ambassador</span>
+    </div>
+    <div class="divider"></div>
+    <div class="person-row mb-2">
+      <div class="avatar av-3">SH</div>
+      <div class="meta"><b>Shahnaz Begum <i class="bi bi-patch-check-fill" style="color:#8b5cf6"></i></b><span>Community Guardian · Pallabi</span></div>
+      <span class="chip chip-guardian">Guardian</span>
+    </div>
+    <div class="divider"></div>
+    <div class="person-row">
+      <div class="avatar av-6">TK</div>
+      <div class="meta"><b>Tania Karim</b><span>Friend · Emergency contact</span></div>
+      <span class="chip chip-slate">Friend</span>
+    </div>
+  </div>
+
+  <div class="section-label">Circle Permissions</div>
+  <div class="card-soft">
+    <div class="toggle-row"><div class="t-meta"><b>Allow circle to see live journey</b><span>Only while a Safe Walk is active</span></div><div class="switch on" onclick="tog(this)"></div></div>
+    <div class="toggle-row"><div class="t-meta"><b>Auto-alert on "Scared" or "Danger"</b><span>Notify all circle members instantly</span></div><div class="switch on" onclick="tog(this)"></div></div>
+    <div class="toggle-row"><div class="t-meta"><b>Share location history</b><span>Past journeys visible to family only</span></div><div class="switch" onclick="tog(this)"></div></div>
+  </div>
+
+  <button class="btn-ghost mb-4" onclick="go('addperson')"><i class="bi bi-person-plus"></i> Add Guardian or Ambassador</button>
+</section>

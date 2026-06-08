@@ -1,0 +1,24 @@
+<section class="page" id="page-verifytask">
+  <div class="notice notice-warn"><i class="bi bi-exclamation-triangle-fill"></i><div><b>Do not confront suspects. Do not publish accusations.</b> Your role is to verify safety, support the person, and escalate responsibly.</div></div>
+
+  <div class="card-soft">
+    <div class="row-between mb-2"><span class="chip chip-navy">Task #CR-2049</span><span class="chip chip-uncomf">Needs Verification</span></div>
+    <b class="disp" style="font-size:16px">Community Concern · Harassment</b>
+    <p class="muted mt-2 mb0" style="font-size:13px;line-height:1.55">A witness reported repeated harassment near a bus stop in Banani 11 around evening hours. Reporter identity is protected. No names of involved parties have been shared.</p>
+  </div>
+
+  <div class="section-label">Verification Checklist</div>
+  <div class="card-soft">
+    <div class="toggle-row"><div class="t-meta"><b>Confirmed location is real & active</b></div><div class="switch on" onclick="tog(this)"></div></div>
+    <div class="toggle-row"><div class="t-meta"><b>Cross-checked with other reports</b></div><div class="switch on" onclick="tog(this)"></div></div>
+    <div class="toggle-row"><div class="t-meta"><b>Person at risk reached safely</b><span>Discreet support outreach</span></div><div class="switch" onclick="tog(this)"></div></div>
+  </div>
+
+  <label class="field-label">Verification notes (private)</label>
+  <textarea class="input-soft" rows="3" placeholder="Record only verified facts. No judgement, no public detail."></textarea>
+
+  <div class="section-label">Decide next step</div>
+  <button class="btn-ghost" onclick="toast('Sent to Community Guardian review')"><i class="bi bi-award"></i> Send for Guardian Review</button>
+  <button class="btn-ghost" onclick="toast('Support outreach requested')"><i class="bi bi-heart"></i> Request Support Outreach</button>
+  <button class="btn-block-lg btn-danger mb-4" onclick="go('support')"><i class="bi bi-telephone-forward"></i> Escalate to Platform Authority</button>
+</section>

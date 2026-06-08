@@ -1,0 +1,25 @@
+<section class="page" id="page-anon">
+  <div class="guardian-hero" style="background:linear-gradient(150deg,#1b3563,#0b1d3a);margin-bottom:14px">
+    <div class="g-av" style="background:linear-gradient(150deg,#5a6b85,#3c4960);box-shadow:0 0 0 4px rgba(255,255,255,.2)">🕶️</div>
+    <h2 style="font-size:20px">Anonymous Witness Mode</h2>
+    <p class="tiny mb0" style="opacity:.8;margin-top:4px">Your identity is hidden. Share what you saw safely.</p>
+  </div>
+
+  <div class="card-soft">
+    <div class="toggle-row"><div class="t-meta"><b>Hide my identity completely</b><span>Even from ambassadors</span></div><div class="switch on" onclick="tog(this)"></div></div>
+    <div class="toggle-row"><div class="t-meta"><b>Hide from local public</b><span>Never appears in community feed</span></div><div class="switch on" onclick="tog(this)"></div></div>
+    <div class="toggle-row"><div class="t-meta"><b>Share only with verified ambassadors & guardians</b></div><div class="switch on" onclick="tog(this)"></div></div>
+  </div>
+
+  <label class="field-label">What would you like to report?</label>
+  <textarea class="input-soft" rows="4" placeholder="You are safe. Tell us what you witnessed — no personal details about you are stored."></textarea>
+
+  <label class="field-label">Evidence (optional)</label>
+  <div class="photo-ph" onclick="toast('Evidence upload — secure & encrypted')">
+    <div class="center"><i class="bi bi-cloud-arrow-up"></i>Tap to attach photo, audio or video<br><span class="tiny">Stored encrypted · stripped of metadata</span></div>
+  </div>
+
+  <div class="notice notice-safe"><i class="bi bi-chat-dots-fill"></i><div><b>Safe communication channel</b> — a verifier may send anonymous follow-up questions. You can reply without revealing who you are.</div></div>
+
+  <button class="btn-block-lg btn-navy mb-4" onclick="toast('Anonymous report sent securely'); go('status')"><i class="bi bi-incognito"></i> Send Anonymously</button>
+</section>

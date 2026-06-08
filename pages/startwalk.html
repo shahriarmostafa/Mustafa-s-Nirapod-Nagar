@@ -1,0 +1,27 @@
+<section class="page" id="page-startwalk">
+  <div class="notice notice-safe"><i class="bi bi-shield-check"></i><div>Your live location is shared <b>only</b> with people you choose. You can stop sharing any time.</div></div>
+
+  <div class="map-faux">
+    <div class="road r1"></div><div class="road r2"></div>
+    <div class="you"></div>
+    <div class="resp ic-teal" style="left:20%;top:20%">🛡️</div>
+    <div class="resp ic-purple" style="right:18%;bottom:22%">👤</div>
+  </div>
+
+  <label class="field-label">Starting from</label>
+  <input class="input-soft" value="Dhanmondi 27, Dhaka" readonly>
+  <div class="muted tiny mt-1" style="padding-left:4px"><i class="bi bi-geo-alt"></i> Area auto-detected from your coordinates</div>
+
+  <label class="field-label">Destination</label>
+  <input class="input-soft" placeholder="Enter destination (e.g. Mirpur 10, Home)">
+
+  <label class="field-label">Who can follow this journey?</label>
+  <div class="card-soft mt-1">
+    <div class="toggle-row"><div class="t-meta"><b>My Guardian Circle</b><span>8 trusted people</span></div><div class="switch on" onclick="tog(this)"></div></div>
+    <div class="toggle-row"><div class="t-meta"><b>Nearby Verified Ambassadors</b><span>Available responders in your area</span></div><div class="switch on" onclick="tog(this)"></div></div>
+    <div class="toggle-row"><div class="t-meta"><b>Community Guardians</b><span>Senior trusted overseers</span></div><div class="switch" onclick="tog(this)"></div></div>
+  </div>
+
+  <button class="btn-block-lg btn-safe mt-2" onclick="go('activewalk')"><i class="bi bi-play-circle-fill"></i> Start Safe Walk</button>
+  <p class="muted tiny center">Tap the status buttons during your journey so we know you're okay.</p>
+</section>

@@ -1,0 +1,29 @@
+<section class="page" id="page-concern">
+  <div class="notice notice-warn"><i class="bi bi-shield-lock-fill"></i><div>This is a <b>Community Concern Report</b> — not a public accusation. No names are exposed. Trained ambassadors and guardians verify before any action.</div></div>
+
+  <label class="field-label">Type of concern</label>
+  <div class="cat-grid">
+    <div class="cat-opt sel" onclick="selCat(this)"><i class="bi bi-exclamation-triangle"></i> Harassment</div>
+    <div class="cat-opt" onclick="selCat(this)"><i class="bi bi-eye"></i> Stalking</div>
+    <div class="cat-opt" onclick="selCat(this)"><i class="bi bi-house-exclamation"></i> Domestic concern</div>
+    <div class="cat-opt" onclick="selCat(this)"><i class="bi bi-shield-exclamation"></i> Possible assault</div>
+    <div class="cat-opt" onclick="selCat(this)"><i class="bi bi-bus-front"></i> Unsafe transport</div>
+    <div class="cat-opt" onclick="selCat(this)"><i class="bi bi-question-circle"></i> Suspicious activity</div>
+  </div>
+
+  <label class="field-label">Area / location</label>
+  <input class="input-soft" placeholder="e.g. near Sylhet Zindabazar point">
+
+  <label class="field-label">What did you witness or hear?</label>
+  <textarea class="input-soft" rows="4" placeholder="Describe calmly and factually. Avoid naming people as guilty — describe what you observed."></textarea>
+
+  <label class="field-label">How should this be handled?</label>
+  <div class="card-soft">
+    <div class="toggle-row"><div class="t-meta"><b>Needs verification first</b><span>Ambassador checks before any step</span></div><div class="switch on" onclick="tog(this)"></div></div>
+    <div class="toggle-row"><div class="t-meta"><b>Support outreach needed</b><span>Quietly reach the person at risk</span></div><div class="switch on" onclick="tog(this)"></div></div>
+  </div>
+
+  <div class="notice notice-info"><i class="bi bi-eye-slash-fill"></i><div>The person involved will <b>not</b> be publicly identified. This protects both victims and the accused until facts are verified.</div></div>
+
+  <button class="btn-block-lg btn-navy mb-4" onclick="toast('Concern submitted for verification'); go('status')"><i class="bi bi-send"></i> Submit Community Concern</button>
+</section>

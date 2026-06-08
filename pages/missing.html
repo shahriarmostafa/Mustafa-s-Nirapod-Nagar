@@ -1,0 +1,36 @@
+<section class="page" id="page-missing">
+  <div class="notice notice-warn"><i class="bi bi-clock-history"></i><div><b>Rapid response.</b> Local ambassadors and guardians are notified immediately while you complete details.</div></div>
+
+  <label class="field-label">Photo of missing person</label>
+  <div class="photo-ph" onclick="toast('Photo added')"><div class="center"><i class="bi bi-person-bounding-box"></i>Tap to add a recent photo</div></div>
+
+  <label class="field-label">Name & age</label>
+  <input class="input-soft" placeholder="e.g. Ruma Akter, 19">
+
+  <label class="field-label">Your relationship</label>
+  <div class="cat-grid">
+    <div class="cat-opt sel" onclick="selCat(this)"><i class="bi bi-house-heart"></i> Family</div>
+    <div class="cat-opt" onclick="selCat(this)"><i class="bi bi-people"></i> Relative</div>
+    <div class="cat-opt" onclick="selCat(this)"><i class="bi bi-person-heart"></i> Friend</div>
+    <div class="cat-opt" onclick="selCat(this)"><i class="bi bi-three-dots"></i> Other</div>
+  </div>
+
+  <label class="field-label">Last seen location</label>
+  <input class="input-soft" placeholder="e.g. Chattogram, GEC Circle">
+  <label class="field-label">Last seen time</label>
+  <input class="input-soft" type="text" placeholder="Today, around 6:30 PM">
+
+  <label class="field-label">Details (clothing, direction, etc.)</label>
+  <textarea class="input-soft" rows="3" placeholder="Anything that helps responders recognise them"></textarea>
+
+  <div class="section-label">Notification flow</div>
+  <div class="card-soft">
+    <div class="flow">
+      <div class="step active"><b>Notify local ambassadors</b><span>Available responders nearby</span></div>
+      <div class="step pending"><b>Guardian review</b><span>Verify & coordinate</span></div>
+      <div class="step pending"><b>Police / platform escalation</b><span>If not found quickly</span></div>
+    </div>
+  </div>
+
+  <button class="btn-block-lg btn-danger mb-4" onclick="toast('Missing person alert broadcast to Chattogram responders'); go('home')"><i class="bi bi-broadcast"></i> Send Rapid Alert</button>
+</section>

@@ -1,0 +1,36 @@
+<section class="page" id="page-addperson">
+  <label class="field-label">What type of trusted person?</label>
+  <div class="cat-grid">
+    <div class="cat-opt sel" onclick="selCat(this)"><i class="bi bi-house-heart"></i> Family</div>
+    <div class="cat-opt" onclick="selCat(this)"><i class="bi bi-person-heart"></i> Friend</div>
+    <div class="cat-opt" onclick="selCat(this)"><i class="bi bi-shield-check"></i> Ambassador</div>
+    <div class="cat-opt" onclick="selCat(this)"><i class="bi bi-award"></i> Guardian</div>
+  </div>
+
+  <label class="field-label">Find by name, phone or community ID</label>
+  <input class="input-soft" placeholder="e.g. Farzana Naznin / Mirpur-A-204">
+
+  <div class="section-label">Suggested verified people near you</div>
+  <div class="card-soft">
+    <div class="person-row mb-2">
+      <div class="avatar av-2">RB</div>
+      <div class="meta"><b>Rumana Begum <i class="bi bi-patch-check-fill verify-tick"></i></b><span>Verified Ambassador · Kazipara</span></div>
+      <button class="btn-pill chip-safe">+ Add</button>
+    </div>
+    <div class="divider"></div>
+    <div class="person-row">
+      <div class="avatar av-3">MH</div>
+      <div class="meta"><b>Mahmuda Haque <i class="bi bi-patch-check-fill" style="color:#8b5cf6"></i></b><span>Community Guardian · Mirpur</span></div>
+      <button class="btn-pill chip-guardian">+ Add</button>
+    </div>
+  </div>
+
+  <label class="field-label">This person can…</label>
+  <div class="card-soft">
+    <div class="toggle-row"><div class="t-meta"><b>See my live journeys</b></div><div class="switch on" onclick="tog(this)"></div></div>
+    <div class="toggle-row"><div class="t-meta"><b>Receive my emergency alerts</b></div><div class="switch on" onclick="tog(this)"></div></div>
+    <div class="toggle-row"><div class="t-meta"><b>View my reports</b><span>Only reports I choose to share</span></div><div class="switch" onclick="tog(this)"></div></div>
+  </div>
+
+  <button class="btn-block-lg btn-navy mb-4" onclick="toast('Trusted person added to your circle'); go('circle')"><i class="bi bi-person-check"></i> Add to Guardian Circle</button>
+</section>
